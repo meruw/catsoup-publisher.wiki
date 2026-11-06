@@ -5,6 +5,6 @@ Start with [[Getting started]], then choose the service you want to connect.
 - [[YouTube]] — connect a channel and upload a private video.
 - [[TikTok]] — authorize an account and send a draft to its inbox.
 - [[Meta]] — connect a Facebook Page and its professional Instagram account.
-- [[X]] — assign a handle and finish the post in your browser.
+- [[X]] — use free browser handoff or connect optional paid API access for direct posting.
 
 See [[Uploads]] for delivery approval and handoff.
